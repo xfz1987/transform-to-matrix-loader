@@ -1,0 +1,41 @@
+/* Example CSS file with various transform properties */
+
+.translate-example {
+  transform: translate(100px, 50px);
+}
+
+.rotate-example {
+  transform: rotate(45deg);
+}
+
+.scale-example {
+  transform: scale(1.5, 2);
+}
+
+.combined-2d {
+  transform: translate(100px, 50px) rotate(45deg) scale(1.5);
+}
+
+.rotate-3d {
+  transform: rotateX(30deg) rotateY(45deg) rotateZ(60deg);
+}
+
+.translate-3d {
+  transform: translate3d(100px, 50px, 30px);
+}
+
+.perspective-example {
+  transform: perspective(500px) rotateY(45deg);
+}
+
+.skew-example {
+  transform: skewX(15deg) skewY(10deg);
+}
+
+.complex-transform {
+  transform: translate3d(100px, 50px, 20px) rotateX(30deg) rotateY(45deg) scale3d(1.2, 1.5, 1);
+}
+
+.matrix-example {
+  transform: matrix(1, 0.5, -0.5, 1, 100, 50);
+}
